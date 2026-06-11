@@ -1,0 +1,121 @@
+/* Hacemos que toda la pantalla sea amarilla y no tenga márgenes locos */
+        html, body {
+            height: 100%;
+            margin: 0;
+            padding: 0;
+            background-color: #FFFF00; /* Fondo Amarillo */
+            font-family: 'Urbanist', sans-serif;
+            color: #000000;
+        }
+
+        /* Contenedor principal: ahora ocupa el 100% del alto de la pantalla con flexbox */
+        .exam-container {
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh; /* 100% del alto de la ventana del navegador */
+            background-color: #FFFFFF; /* Fondo blanco interno */
+            border: 4px solid #000000; /* Borde exterior marcado */
+        }
+
+        /* Encabezado fijo arriba */
+        .exam-header {
+            border-bottom: 3px solid #000000;
+            padding: 20px;
+            text-align: center;
+        }
+
+        /* El cuerpo central se estira para llenar todo el espacio que sobra verticalmente */
+        .main-body-row {
+            flex: 1; 
+            display: flex;
+        }
+
+        /* Divisiones de las 3 columnas principales con bordes claros */
+        .col-menu {
+            border-right: 3px solid #000000;
+            padding: 20px;
+        }
+
+        .col-content {
+            border-right: 3px solid #000000;
+            padding: 20px;
+            display: flex;
+            align-items: center; /* Centra el carrusel verticalmente */
+            justify-content: center;
+        }
+
+        .col-sidebar {
+            padding: 20px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+
+        /* Botones del Menú simples */
+        .menu-btn {
+            display: block;
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 15px;
+            text-align: center;
+            text-decoration: none;
+            color: #000000;
+            border: 2px solid #000000;
+            font-weight: 700;
+            background-color: #FFFFFF;
+        }
+
+        /* Ajuste del carrusel para que ocupe buen tamaño en pantalla completa */
+        .carousel {
+            width: 100%;
+            max-width: 900px;
+            border: 1px solid #000000;
+        }
+
+        .carousel-img {
+            height: 450px; /* Un poco más alto para que luzca en pantallas grandes */
+            object-fit: cover;
+        }
+
+        /* Recuadro de la publicidad */
+        .avatar-box {
+            border: 2px dashed #000000;
+            padding: 20px;
+            background-color: #f9f9f9;
+            max-width: 250px;
+        }
+
+        .avatar-img {
+            width: 100%;
+            max-width: 140px;
+        }
+
+        /* Pie de página fijo abajo */
+        .exam-footer {
+            border-top: 3px solid #000000;
+            padding: 15px;
+            text-align: center;
+            background-color: #FFFFFF;
+        }
+.letra-m-grid {
+        display: grid;
+        grid-template-columns: repeat(11, 40px); /* 11 columnas de 40px */
+        grid-template-rows: repeat(8, 40px);    /* 8 filas de 40px */
+        gap: 0;                                 /* Sin separación para que se unan */
+        margin: 20px auto;
+      }
+
+      /* Celdas vacías totalmente invisibles */
+      .letra-m-grid div {
+        width: 100%;
+        height: 100%;
+        background-color: transparent;
+      }
+
+      /* Celdas pintadas de amarillo que forman la M */
+      .letra-m-grid .pintado {
+        background-color: #FFFF00;
+        box-shadow: inset 0 0 0 0.5px #FFFF00; /* Evita líneas blancas delgadas entre celdas */
+      }
